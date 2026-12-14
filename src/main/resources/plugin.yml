@@ -1,0 +1,16 @@
+
+name: PowerRoulette
+version: 1.0.0
+main: me.powerroulette.PowerRoulette
+api-version: '26.3'
+author: PowerRoulette
+description: An expandable Power SMP system.
+
+commands:
+  startsmp:
+    description: Start the Power SMP
+    usage: /startsmp power
+
+permissions:
+  powerroulette.admin:
+    default: op
